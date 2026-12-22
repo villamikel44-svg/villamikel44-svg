@@ -1,16 +1,66 @@
-## Hi there 👋
 
-<!--
-**villamikel44-svg/villamikel44-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mikel Villa 👋
 
-Here are some ideas to get you started:
+### Software Developer | Web & Mobile Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in San Sebastián, Spain.
+
+I'm a Multiplatform Application Development student
+at CEBANC, passionate about building software,
+web applications and innovative digital solutions.
+
+## Technologies & Tools
+
+**Languages**
+- Java, Python, JavaScript, TypeScript, SQL
+
+**Frontend**
+- HTML, CSS, React, Next.js
+
+**Backend**
+- Node.js, Express, Flask, REST APIs
+
+**Databases**
+- MySQL, SQLite, PostgreSQL, Supabase
+
+**Development Tools**
+- Git, GitHub, Docker, Android Studio, VS Code
+- Visual Studio, WordPress, AI development tools
+
+## Selected Projects
+
+### Bruma Coffee
+Modern landing page developed with React,
+TypeScript, Supabase and Cloudflare Turnstile.
+
+### WAYLO
+Travel platform developed with Next.js and Supabase.
+
+### Titan Lab
+Fitness web application built with Python, Flask,
+JavaScript and SQL.
+
+### DendeTravel
+Travel website redesign using WordPress.
+
+### DecaSport
+Android application developed with Java
+and REST API integration.
+
+### ERP Management System
+Collaborative academic project focused on
+business management and software development.
+
+## Professional Interests
+
+- Full-stack development
+- Web development and e-commerce
+- Artificial intelligence
+- Process automation
+- Database management
+- Mobile application development
+
+## Currently
+
+Open to Erasmus+ internship opportunities,
+professional collaboration and new challenges.
