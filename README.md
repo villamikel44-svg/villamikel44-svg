@@ -30,8 +30,14 @@ web applications and innovative digital solutions.
 ## Selected Projects
 
 ### Bruma Coffee
-Modern landing page developed with React,
-TypeScript, Supabase and Cloudflare Turnstile.
+
+Responsive specialty coffee shop concept built with
+React, TypeScript, Supabase and Cloudflare Turnstile.
+
+- [Source code](https://github.com/villamikel44-svg/bruma-coffee-portfolio)
+- [Live demo](https://bruma-coffee-iota.vercel.app/)
+
+7 passing unit tests and a successful production build.
 
 ### WAYLO
 Travel platform developed with Next.js and Supabase.
