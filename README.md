@@ -81,8 +81,14 @@ Android application developed with Java
 and REST API integration.
 
 ### ERP Management System
-Collaborative academic project focused on
-business management and software development.
+
+Collaborative academic ERP project developed with Java,
+Maven, JDBC and SQL.
+
+My contribution focused on the manufacturing module
+and database connectivity.
+
+- [Source code](https://github.com/villamikel44-svg/ERP-GrupoRojo)
 
 ## Professional Interests
 
