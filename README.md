@@ -77,8 +77,13 @@ interactive navigation and support for Italian, English and Spanish.
 - - [Live demo](https://villamikel44-svg.github.io/travel-website-redesign/)
 
 ### DecaSport
-Android application developed with Java
-and REST API integration.
+
+Collaborative Android application developed with Java
+and Android Studio.
+
+Features REST API integration using Retrofit and Gson,
+user authentication and business management interfaces.
+ [Source code](https://github.com/villamikel44-svg/Android_R2)
 
 ### ERP Management System
 
