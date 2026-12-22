@@ -55,8 +55,15 @@ and an AI-powered travel assistant.
 
 
 ### Titan Lab
-Fitness web application built with Python, Flask,
-JavaScript and SQL.
+
+Collaborative academic project focused on developing
+a fitness web application using Python, Flask,
+HTML, CSS, JavaScript and MySQL.
+
+The project combines web development, backend logic
+and relational database integration.
+
+- [Source code](https://github.com/Gahona/Titan_Lab)
 
 ### Atlas Journeys
 
