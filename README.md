@@ -67,6 +67,7 @@ Features animated destination carousels, responsive layouts,
 interactive navigation and support for Italian, English and Spanish.
 
 - [Source code](https://github.com/villamikel44-svg/travel-website-redesign)
+- - [Live demo](https://villamikel44-svg.github.io/travel-website-redesign/)
 
 ### DecaSport
 Android application developed with Java
