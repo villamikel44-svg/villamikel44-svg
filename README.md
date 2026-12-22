@@ -39,8 +39,20 @@ React, TypeScript, Supabase and Cloudflare Turnstile.
 
 7 passing unit tests and a successful production build.
 
+
 ### WAYLO
-Travel platform developed with Next.js and Supabase.
+
+Travel discovery platform built with React, Vite,
+Tailwind CSS and Google Gemini AI.
+
+Features destination catalogues, guide filtering
+and an AI-powered travel assistant.
+
+- [Source code](https://github.com/villamikel44-svg/waylo-portfolio)
+- [Live demo](https://waylo-azure.vercel.app/)
+
+7 passing unit tests and a successful production build.
+
 
 ### Titan Lab
 Fitness web application built with Python, Flask,
