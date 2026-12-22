@@ -58,8 +58,15 @@ and an AI-powered travel assistant.
 Fitness web application built with Python, Flask,
 JavaScript and SQL.
 
-### DendeTravel
-Travel website redesign using WordPress.
+### Atlas Journeys
+
+Responsive multilingual travel website redesign built with
+HTML, CSS and JavaScript, with planned WordPress integration.
+
+Features animated destination carousels, responsive layouts,
+interactive navigation and support for Italian, English and Spanish.
+
+- [Source code](https://github.com/villamikel44-svg/travel-website-redesign)
 
 ### DecaSport
 Android application developed with Java
